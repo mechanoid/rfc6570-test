@@ -50,3 +50,14 @@ Deno.test("no params", () => {
   // the prefix slash results in no ? suffix
   assertEquals(res, "my-domain.de");
 });
+
+Deno.test("additional params", () => {
+  const args = {
+    param1: "hello",
+    param2: "world",
+    param3: "will_not_be_shown",
+  };
+  const res = expand(`my-domain.de{?param1,param2}`, args);
+  // the prefix slash results in no ? suffix
+  assertEquals(res, "my-domain.de?param1=hello&param2=world");
+});
