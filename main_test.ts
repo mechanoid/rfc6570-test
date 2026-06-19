@@ -51,7 +51,7 @@ Deno.test("no params", () => {
   assertEquals(res, "my-domain.de");
 });
 
-Deno.test("additional params", () => {
+Deno.test("additional params not in template", () => {
   const args = {
     param1: "hello",
     param2: "world",
