@@ -1,0 +1,5 @@
+# editor configs
+.zed
+
+# project build files
+node_modules/

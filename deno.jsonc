@@ -1,0 +1,10 @@
+{
+  "tasks": {
+    "dev": "deno run --watch --allow-net main.ts",
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert",
+    "uri-templates-es": "npm:uri-templates-es",
+  },
+  "nodeModulesDir": "auto",
+}
